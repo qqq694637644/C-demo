@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.rsuser
+*.log
+src/Cdemo.Desktop/authsettings.json
+TestResults/
+coverage/
