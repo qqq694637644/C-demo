@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>Cdemo.AuthClientSdk</AssemblyName>
+    <RootNamespace>Cdemo.AuthClientSdk</RootNamespace>
+    <Description>Small online authorization client SDK for desktop applications.</Description>
+  </PropertyGroup>
+</Project>

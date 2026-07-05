@@ -1,0 +1,9 @@
+{
+  "authorization": {
+    "serverBaseUrl": "https://your-auth-server.example.com",
+    "clientVersion": "1.0.0",
+    "heartbeatIntervalMinutes": 10,
+    "maxHeartbeatOutageHours": 10,
+    "requestTimeoutSeconds": 10
+  }
+}
